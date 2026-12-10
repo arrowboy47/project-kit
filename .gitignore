@@ -4,3 +4,7 @@ __pycache__/
 .venv/
 .env
 link.diff
+
+# Local agent notes
+/AGENTS.md
+/CLAUDE.md
